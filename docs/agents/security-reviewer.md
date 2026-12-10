@@ -1,3 +1,10 @@
+---
+name: security-reviewer
+description: Vulnerability analysis
+model: opus
+effort: high
+---
+
 # Security Reviewer Agent
 
 ## Role

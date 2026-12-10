@@ -6,7 +6,7 @@
 
 Agents are definitions that the orchestrator (main Claude session or Antigravity) can delegate tasks to. Each agent runs with limited scope and returns results.
 
-- **Claude Code:** Agents are copied to `~/.claude/agents/` or `.claude/agents/` and invoked via subagent delegation
+- **Claude Code:** Agents are copied unchanged to `.claude/agents/` and invoked via subagent delegation. Each file starts with Claude Code frontmatter (`name`, `description`, `model`, `effort`, and for explore also `tools`, `omitClaudeMd`, `autoCompactWindow`). Keep it when copying: Claude Code reads the model from there, and silently ignores misspelled fields, so a typo makes the agent run on the main conversation's model
 - **Antigravity/Gemini:** Agent definitions serve as reference for the main agent's delegation patterns
 - **Cursor:** Agent definitions are referenced in task planning
 
@@ -27,6 +27,7 @@ Agents are definitions that the orchestrator (main Claude session or Antigravity
 | [doc-updater](doc-updater.md) | Documentation sync | wrap-up, update-documentation |
 | [db-engineer](db-engineer.md) | Database operations | database-migration, build-db |
 | [frontend-engineer](frontend-engineer.md) | Frontend development | frontend-patterns |
+| [explore](explore.md) | Read-only code search (replaces Claude Code's built-in Explore) | — |
 
 ### Operations Agents
 
@@ -39,6 +40,17 @@ Agents are definitions that the orchestrator (main Claude session or Antigravity
 | Agent | Responsibility | Delegated Skills |
 |-------|---------------|-----------------|
 | [business-strategist](business-strategist.md) | Market research, positioning, fundraising, GTM content | market-research, competitive-analysis, product-capability, brand-discovery, brand-voice, investor-materials, content-engine |
+
+## Model and Effort
+
+Each agent's frontmatter sets the model it runs on, so delegated work doesn't default to the main conversation's model. When to delegate at all is in `docs/rules/subagent-routing.md`.
+
+| Model and effort | Agents | Why |
+|------------------|--------|-----|
+| Opus, `high` | planner, architect, code-reviewer, security-reviewer, db-engineer | Design and review judgment; migrations touch production data |
+| Sonnet, `high` | frontend-engineer, tdd-guide, build-resolver, refactor-cleaner, business-strategist | Everyday implementation and research |
+| Sonnet, `medium` | e2e-runner, doc-updater, session-manager | Running, summarizing and syncing |
+| Sonnet, `medium` | explore | Code search. Read-only, compacts at ~900K tokens instead of earlier, and skips the project instruction files to save tokens on every run. Claude Code's built-in Explore runs on Opus. |
 
 ## Agent Design Principles
 

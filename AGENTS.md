@@ -245,7 +245,7 @@ Generate each spec **one at a time**, present to user, wait for approval.
    **For Claude Code (`.claude/`):**
    - `.claude/rules/` — Copy rule files from `docs/rules/`
    - `.claude/skills/` — Copy skill files from `docs/skills/`
-   - `.claude/agents/` — Copy agent files from `docs/agents/`
+   - `.claude/agents/` — Copy agent files from `docs/agents/` unchanged. Their frontmatter (`name`, `description`, `model`, `effort`) is what Claude Code reads, so keep it as-is; `explore.md` replaces Claude Code's built-in Explore with a cheaper Sonnet version
    - `.claude/hooks.json` — Memory persistence hooks (PreCompact, Stop, SessionStart) + verification hooks
    - `.claude/settings.json` fragment — MCP recommendations and tool permissions
    - `.claude/homunculus/instincts/` — Learned pattern files (created during development)

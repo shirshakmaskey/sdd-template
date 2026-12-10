@@ -1,3 +1,10 @@
+---
+name: session-manager
+description: Context & memory management
+model: sonnet
+effort: medium
+---
+
 # Session Manager Agent
 
 ## Role

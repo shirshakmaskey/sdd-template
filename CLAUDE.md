@@ -4,9 +4,9 @@ Read `AGENTS.md` for all project instructions, rules, and workflows.
 
 ## Quick Reference
 
-- **Rules:** `docs/rules/` — Always-on behavioral guardrails (security, coding style, context management, git, testing)
+- **Rules:** `docs/rules/` — Always-on behavioral guardrails (security, coding style, context management, git, testing, subagent routing)
 - **Skills:** `docs/skills/` — On-demand workflow recipes (32 skills across 5 categories)
-- **Agents:** `docs/agents/` — Subagent definitions for task delegation (13 agents)
+- **Agents:** `docs/agents/` — Subagent definitions for task delegation (14 agents, each with its own model and effort level)
 - **Workflows:** `docs/workflows/` — High-level agent workflows (plan-feature, build, debug, discuss, test, wrap-up)
 - **SOPs:** `docs/sops/` — Standard Operating Procedures (deployment, backup, incident response)
 - **Specs:** `docs/specs/` — Engineering contracts (API, database, events)

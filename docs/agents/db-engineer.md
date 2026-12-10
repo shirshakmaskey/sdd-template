@@ -1,3 +1,10 @@
+---
+name: db-engineer
+description: Database operations
+model: opus
+effort: high
+---
+
 # DB Engineer Agent
 
 ## Role

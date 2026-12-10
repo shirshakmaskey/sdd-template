@@ -21,6 +21,7 @@ Unlike skills (invoked on demand), rules are **always active**. Keep them concis
 | [context-management.md](context-management.md) | AI Efficiency | Token optimization, MCP discipline, context budget awareness |
 | [git-workflow.md](git-workflow.md) | Version Control | Conventional commits, branching strategy, push restrictions |
 | [testing.md](testing.md) | Quality Assurance | TDD workflow, coverage targets, test naming conventions |
+| [subagent-routing.md](subagent-routing.md) | AI Efficiency | Which work goes to which subagent and model, briefing, cleanup when a task is done |
 
 ## Adding New Rules
 

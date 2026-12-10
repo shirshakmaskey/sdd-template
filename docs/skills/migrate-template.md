@@ -21,8 +21,8 @@ These are **new directories** that don't exist in old SDD projects. They can be 
 
 | Directory | Files | Notes |
 |-----------|-------|-------|
-| `docs/rules/` | 6 files (README + 5 rules) | Universal guardrails — no project-specific content |
-| `docs/agents/` | 14 files (README + 13 agents) | Universal agent definitions |
+| `docs/rules/` | 7 files (README + 6 rules) | Universal guardrails — no project-specific content |
+| `docs/agents/` | 15 files (README + 14 agents) | Universal agent definitions |
 | `docs/sops/` | 4 files (README + 3 templates) | SOP templates with `{{PLACEHOLDER}}` values |
 | `docs/templates/` | 2 files (session-summary, learned-pattern) | Session management templates |
 | `docs/GUIDE.md` | 1 file | Usage guide |

@@ -1,3 +1,10 @@
+---
+name: frontend-engineer
+description: Frontend development
+model: sonnet
+effort: high
+---
+
 # Frontend Engineer Agent
 
 ## Role

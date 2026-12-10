@@ -1,3 +1,10 @@
+---
+name: refactor-cleaner
+description: Dead code cleanup & refactoring
+model: sonnet
+effort: high
+---
+
 # Refactor Cleaner Agent
 
 ## Role
