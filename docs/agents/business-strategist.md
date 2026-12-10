@@ -1,3 +1,10 @@
+---
+name: business-strategist
+description: Market research, positioning, fundraising, GTM content
+model: sonnet
+effort: high
+---
+
 # Business Strategist Agent
 
 ## Role

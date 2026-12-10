@@ -80,7 +80,7 @@ your-project/
 │   │   ├── README.md              ← ADR index
 │   │   └── TEMPLATE.md            ← ADR format template
 │   │
-│   ├── agents/                    ← Subagent definitions (13 agents)
+│   ├── agents/                    ← Subagent definitions (14 agents)
 │   │   ├── README.md              ← Agent index
 │   │   ├── planner.md             ← Feature planning & task breakdown
 │   │   ├── architect.md           ← System design decisions
@@ -104,7 +104,7 @@ your-project/
 │   │   ├── README.md              ← Role index
 │   │   └── TEMPLATE.md            ← Role format template
 │   │
-│   ├── rules/                     ← Always-on guardrails (5 rules)
+│   ├── rules/                     ← Always-on guardrails (6 rules)
 │   │   ├── README.md              ← Rule index
 │   │   ├── security.md            ← Prompt defense, credentials, input safety
 │   │   ├── coding-style.md        ← Code quality, naming, error handling
@@ -586,4 +586,4 @@ Copy rules and workflows to `.cursor/rules/` manually or during bootstrap. Curso
 
 > **Last Updated:** June 2026
 > **Template Version:** SDD + ECC Synthesis v1.0
-> **Components:** 32 skills · 13 agents · 5 rules · 3 SOPs · 8 workflows
+> **Components:** 32 skills · 14 agents · 6 rules · 3 SOPs · 8 workflows

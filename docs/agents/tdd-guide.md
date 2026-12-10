@@ -1,3 +1,10 @@
+---
+name: tdd-guide
+description: Test-driven development
+model: sonnet
+effort: high
+---
+
 # TDD Guide Agent
 
 ## Role

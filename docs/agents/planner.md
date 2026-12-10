@@ -1,3 +1,10 @@
+---
+name: planner
+description: Feature planning & task breakdown
+model: opus
+effort: high
+---
+
 # Planner Agent
 
 ## Role

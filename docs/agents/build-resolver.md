@@ -1,3 +1,10 @@
+---
+name: build-resolver
+description: Build error resolution
+model: sonnet
+effort: high
+---
+
 # Build Resolver Agent
 
 ## Role

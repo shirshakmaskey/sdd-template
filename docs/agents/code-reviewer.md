@@ -1,3 +1,10 @@
+---
+name: code-reviewer
+description: Quality & security review
+model: opus
+effort: high
+---
+
 # Code Reviewer Agent
 
 ## Role

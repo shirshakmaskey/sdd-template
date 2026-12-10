@@ -1,3 +1,10 @@
+---
+name: e2e-runner
+description: E2E test execution
+model: sonnet
+effort: medium
+---
+
 # E2E Runner Agent
 
 ## Role

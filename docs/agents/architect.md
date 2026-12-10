@@ -1,3 +1,10 @@
+---
+name: architect
+description: System design decisions
+model: opus
+effort: high
+---
+
 # Architect Agent
 
 ## Role

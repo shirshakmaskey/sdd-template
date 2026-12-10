@@ -1,3 +1,10 @@
+---
+name: doc-updater
+description: Documentation sync
+model: sonnet
+effort: medium
+---
+
 # Doc Updater Agent
 
 ## Role
